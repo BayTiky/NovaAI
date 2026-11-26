@@ -1,0 +1,2 @@
+# NovaAI
+Yapay zeka. 
